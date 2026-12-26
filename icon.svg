@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Дмитрий Белич</title>
+  <defs>
+    <clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#ff6a2a"/>
+      <stop offset=".62" stop-color="#ff5020"/>
+      <stop offset="1" stop-color="#e93b15"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tile)" fill="#121310">
+    <path d="M0 0H512V512H0Z" fill="url(#sky)"/>
+    <circle cx="247" cy="228" r="169" fill="#ffdfaa"/>
+    <!-- Hair and scarf blowing away from the face. -->
+    <path d="M268 217Q343 171 376 226C402 272 459 278 512 203C482 268 428 299 374 264Q405 295 458 277C400 322 364 270 329 276L306 297Z"/>
+    <path d="M330 220Q371 211 398 238T494 198Q443 264 399 244T330 220M354 254Q398 312 484 272Q403 325 354 254"/>
+    <path d="M309 278C374 239 413 356 523 285L517 317Q466 364 381 313L410 342L345 315L324 331Z"/>
+    <!-- Neck, collar and the diagonal cut of the robe. -->
+    <path d="M160 238L176 261L169 279L153 300L170 305L176 336L202 357L181 371L153 372L125 401L61 428L-8 482V520H522V455L422 407L369 355L352 312L340 316L332 263L352 234L320 201Z"/>
+    <path fill="#ff5625" d="M194 356L233 348L312 306L290 329L223 360L198 366L186 384L108 430L161 384L177 382ZM197 394L309 342L272 372L288 369L187 413L218 390ZM255 404L329 349L271 406L282 408L178 460L235 413ZM344 332L367 366L401 402L359 377Z"/>
+    <g transform="translate(359 423) rotate(-25)">
+      <path d="M-250-16H135Q141 0 135 16H-250Z"/>
+      <path fill="#ff5625" d="M-252-15L-11-16L-105-7L-84-5L-250 0Z"/>
+      <path d="M-11-34Q-3-39 6-35L10 34Q1 39-7 36Z"/>
+      <path fill="#ffb675" d="M10 0L23-8L36 0L23 8ZM41 0L54-8L67 0L54 8ZM72 0L85-8L98 0L85 8ZM103 0L116-8L129 0L116 8Z"/>
+      <path fill="#ff5625" d="M-9-33L-3-35L1 23ZM9-16H108L6-12Z"/>
+    </g>
+    <!-- Nose, cheekbone and a single slit of light under the brim. -->
+    <path fill="#ff5625" d="M171 298L208 290L278 257L241 284L253 284L183 304ZM185 326L237 304L219 321Z"/>
+    <path fill="#ffdfaa" d="M181 264L243 245L212 266L197 268L200 261ZM172 296L184 277L182 292Z"/>
+    <path d="M279 222Q309 289 260 316Q299 275 279 222M309 218Q349 250 363 303L346 291L364 334Q332 304 309 218"/>
+    <!-- Kasa, with a single curved cut separating the rim. -->
+    <path fill="#ff5625" d="M168 246L231 185L376 191L356 215Q270 224 173 258Z"/>
+    <path d="M38 295L122 218L111 222L178 151L208 113L240 107L246 114L302 139L291 130L454 198Q278 194 38 295Z"/>
+    <path d="M38 295Q261 197 454 198C405 208 360 207 327 216L341 219Q186 248 38 295Z"/>
+    <path fill="#ff5625" d="M76 269L209 125L148 204L163 197ZM158 222L218 132L189 193L193 189ZM201 204L228 130L214 201ZM234 122L251 190L244 183ZM247 126L302 183L289 176ZM264 132L374 184L342 177ZM230 113L211 119L216 114Z"/>
+    <path fill="#ffdfaa" d="M51 287Q230 201 431 197Q240 208 51 287Z"/>
+  </g>
+</svg>
