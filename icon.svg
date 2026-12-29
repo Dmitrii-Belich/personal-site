@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Дмитрий Белич</title>
+  <defs>
+    <clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath>
+    <linearGradient id="lime" x2=".35" y2="1">
+      <stop stop-color="#d0ff63"/>
+      <stop offset=".52" stop-color="#c0fa43"/>
+      <stop offset="1" stop-color="#acf128"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tile)" fill="#0c0c0d" fill-rule="evenodd">
+    <path d="M0 0H512V512H0Z" fill="url(#lime)"/>
+    <g id="ronin">
+      <path d="M46 281 208 94 249 85 466 187Q276 193 46 281Z
+               M114 242 213 114 155 211Z"/>
+      <path d="M151 263Q247 232 340 217Q389 273 462 216Q433 279 350 267Q405 312 459 278
+               Q423 344 341 313L361 367 160 432 319 308 184 374 165 338 272 288 151 316 124 308Z
+               M150 283 263 249 206 287 175 294 182 280Z"/>
+    </g>
+  </g>
+</svg>

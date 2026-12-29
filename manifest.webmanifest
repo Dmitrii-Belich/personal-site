@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "lang": "ru",
+  "name": "Дмитрий Белич",
+  "short_name": "Дмитрий Белич",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c0c0d",
+  "theme_color": "#0c0c0d",
+  "icons": [
+    {
+      "src": "icon-192.png?v=311aa1adcb84",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png?v=28a0f0986a9a",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "maskable.png?v=14665f00ea3b",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
